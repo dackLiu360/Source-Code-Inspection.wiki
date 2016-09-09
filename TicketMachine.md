@@ -14,9 +14,7 @@ Cliente	Usuário da máquina de vender bilhetes.
 
 1.2	Diagrama dos Casos de Uso
 
-![](http://i.imgur.com/UtzdlrF.png)
- 
-
+![](https://github.com/dackLiu360/Source-Code-Inspection/blob/master/img01.png)
 
 1.3	Especificação dos Casos de Uso
 
@@ -100,31 +98,29 @@ Ações do Ator	Ações do Sistema
 
 1.4.1	Tela principal
 
-![](http://i.imgur.com/P3YDe0D.png) 
-
+![](https://github.com/dackLiu360/Source-Code-Inspection/blob/master/img02.PNG)
 
 2	Projeto Orientado a Objetos
 
 2.1	Diagrama de Classes Principal
 
- ![](http://i.imgur.com/W5BLyag.png)
-
+![](https://github.com/dackLiu360/Source-Code-Inspection/blob/master/img03.png)
 
 2.2	Diagrama de Classes de interação
 
-![](http://i.imgur.com/0wJiabZ.png) 
+![](https://github.com/dackLiu360/Source-Code-Inspection/blob/master/img04.png)
 
 2.3	Diagrama de Seqüência – Inserir dinheiro
 
- ![](http://i.imgur.com/3Ygo0Gx.png)
+![](https://github.com/dackLiu360/Source-Code-Inspection/blob/master/img05.png)
 
 2.4	Diagrama de Seqüência – Solicitar bilhete
 
- ![](http://i.imgur.com/tjBW8z9.png)
+![](https://github.com/dackLiu360/Source-Code-Inspection/blob/master/img06.png)
 
 2.5	Diagrama de Seqüência – Solicitar troco
 
- ![](http://i.imgur.com/nfDTVwA.png)
+![](https://github.com/dackLiu360/Source-Code-Inspection/blob/master/img08.png)
 
 É importante salientar que estes diagramas representam apenas o fluxo principal dos casos de uso.
 
