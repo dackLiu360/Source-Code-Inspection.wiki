@@ -14,6 +14,7 @@ Cliente	Usuário da máquina de vender bilhetes.
 
 1.2	Diagrama dos Casos de Uso
 
+![](http://i.imgur.com/UtzdlrF.png)
  
 
 
@@ -96,32 +97,34 @@ Ações do Ator	Ações do Sistema
 
 1.4	Protótipos
 
+
 1.4.1	Tela principal
 
- 
+![](http://i.imgur.com/P3YDe0D.png) 
 
 
 2	Projeto Orientado a Objetos
 
 2.1	Diagrama de Classes Principal
 
- 
+ ![](http://i.imgur.com/W5BLyag.png)
 
 
 2.2	Diagrama de Classes de interação
 
- 
+![](http://i.imgur.com/0wJiabZ.png) 
+
 2.3	Diagrama de Seqüência – Inserir dinheiro
 
- 
+ ![](http://i.imgur.com/3Ygo0Gx.png)
 
 2.4	Diagrama de Seqüência – Solicitar bilhete
 
- 
+ ![](http://i.imgur.com/tjBW8z9.png)
 
 2.5	Diagrama de Seqüência – Solicitar troco
 
- 
+ ![](http://i.imgur.com/nfDTVwA.png)
 
 É importante salientar que estes diagramas representam apenas o fluxo principal dos casos de uso.
 
