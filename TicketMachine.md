@@ -158,3 +158,12 @@ Tabela 2. Defeitos de código [Jones 2009].
 |Controle | Ocorre quando um comando de desvio condicional é usado de forma incorreta|
 |Excesso| Existem trechos de código irrelevantes e desnecessários. |
 |Dados| Ocorre quando uma estrutura de dados é manipulada de forma incorreta (por exemplo, quando se tenta acessar um índice inexistente de um vetor/matriz).|
+
+4 Referências
+
+Pötter, H.; Schots, M. , 2011. InspectorX: Um Jogo para o Aprendizado em Inspeção de
+Software. Anais do FEES11 - Fórum de Educação em Engenharia de Software, São Paulo-SP,
+Brasil.
+Jones, C., 2009. Software Engineering Best Practices, McGraw-Hill Inc., New York, USA.
+Shull, F., 1998. Developing Techniques for Using Software Documents: A Series of Empirical
+Studies, Ph.D. Thesis, University of Maryland, College Park.
