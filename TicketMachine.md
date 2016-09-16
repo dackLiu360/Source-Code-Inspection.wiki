@@ -13,4 +13,5 @@ sua operação.
 
 1.2 Diagrama dos Casos de Uso
 
+[[/Images/img01.png]]
 ![](https://github.com/dackLiu360/Source-Code-Inspection/blob/master/Images/img01.png)
