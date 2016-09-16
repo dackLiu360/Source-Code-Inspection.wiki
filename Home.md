@@ -1,26 +1,26 @@
 # Ticket Machine
 
 
-1 Engenharia de Requisitos
+## 1 Engenharia de Requisitos
 
 As estações de trem freqüentemente fornecem máquinas de vender bilhetes que imprimem
 um bilhete quando um cliente insere a quantia correta para pagar a passagem. As
 máquinas mantêm uma soma total da quantidade de dinheiro que coletou durante toda
 sua operação.
 
-1.1 Catálogo dos Atores
+### 1.1 Catálogo dos Atores
 
 | Ator | Descrição |
 | ------------- | ------------- |
 | Cliente  | Usuário da máquina de vender bilhetes  |
 
-1.2 Diagrama dos Casos de Uso
+### 1.2 Diagrama dos Casos de Uso
 
 ![](https://github.com/dackLiu360/Source-Code-Inspection/blob/master/img/img1.JPG)
 
-1.3 Especificação dos Casos de Uso
+###1.3 Especificação dos Casos de Uso
 
-1.3.1 CSU01 – Inserir dinheiro
+###1.3.1 CSU01 – Inserir dinheiro
 
 | ||
 | ------------- | ------------- |
@@ -53,7 +53,7 @@ sua operação.
 | 3. O Cliente retira a nota de papel-moeda. | |
 | | 4. Volta ao passo 6 do Fluxo Principal. |
 
-1.3.2 CSU02 – Solicitar bilhete
+### 1.3.2 CSU02 – Solicitar bilhete
 
 | | |
 |----|----|
@@ -81,7 +81,7 @@ sua operação.
 | | 1. O Sistema informa que o saldo é insuficiente |
 | | 2. Volta ao passo 3 do Fluxo Principal. |
 
-1.3.2 CSU03 – Solicitar troco
+### 1.3.2 CSU03 – Solicitar troco
 
 | | |
 |----|---|
@@ -104,38 +104,38 @@ sua operação.
 ||3. O Sistema zera o valor do saldo|
 ||3. O sistema informa o saldo atual. Caso de Uso é encerrado.|
 
-1.4 Protótipos
+### 1.4 Protótipos
 
-1.4.1 Tela principal
+### 1.4.1 Tela principal
 
 ![](https://github.com/dackLiu360/Source-Code-Inspection/blob/master/img/img2.JPG)
 
-2 Projeto Orientado a Objetos
+## 2 Projeto Orientado a Objetos
 
-2.1 Diagrama de Classes Principal
+### 2.1 Diagrama de Classes Principal
 
 ![](https://github.com/dackLiu360/Source-Code-Inspection/blob/master/img/img3.JPG)
 
-2.2 Diagrama de Classes de interação
+### 2.2 Diagrama de Classes de interação
 
 ![](https://github.com/dackLiu360/Source-Code-Inspection/blob/master/img/img4.JPG)
 
-2.3 Diagrama de Seqüência – Inserir dinheiro
+### 2.3 Diagrama de Seqüência – Inserir dinheiro
 
 ![](https://github.com/dackLiu360/Source-Code-Inspection/blob/master/img/img5.JPG)
 
-2.4 Diagrama de Seqüência – Solicitar bilhete
+### 2.4 Diagrama de Seqüência – Solicitar bilhete
 
 ![](https://github.com/dackLiu360/Source-Code-Inspection/blob/master/img/img6.JPG)
 
-2.5 Diagrama de Seqüência – Solicitar troco
+### 2.5 Diagrama de Seqüência – Solicitar troco
 
 ![](https://github.com/dackLiu360/Source-Code-Inspection/blob/master/img/img7.JPG)
 
 É importante salientar que estes diagramas representam apenas o fluxo principal dos casos
 de uso.
 
-3 Inspeção
+## 3 Inspeção
 
 Crie um relatório com o resultado da inspeção deste documento. Liste os defeitos e
 apresente onde foram encontrados. Classifique os defeitos por categoria (veja tabela
@@ -162,7 +162,7 @@ Tabela 2. Defeitos de código [Jones 2009].
 |Excesso| Existem trechos de código irrelevantes e desnecessários. |
 |Dados| Ocorre quando uma estrutura de dados é manipulada de forma incorreta (por exemplo, quando se tenta acessar um índice inexistente de um vetor/matriz).|
 
-4 Referências
+## 4 Referências
 
 Pötter, H.; Schots, M. , 2011. InspectorX: Um Jogo para o Aprendizado em Inspeção de
 Software. Anais do FEES11 - Fórum de Educação em Engenharia de Software, São Paulo-SP,
