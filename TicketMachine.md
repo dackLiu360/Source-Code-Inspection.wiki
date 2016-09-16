@@ -15,3 +15,5 @@ sua operação.
 
 [[/Images/img01.png]]
 ![](https://github.com/dackLiu360/Source-Code-Inspection/blob/master/Images/img01.png)
+
+[[https://github.com/dackLiu360/Source-Code-Inspection/blob/master/Images/img01.png|alt=octocat]]
