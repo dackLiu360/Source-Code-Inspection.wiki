@@ -41,8 +41,8 @@ sua operação.
 | 1. O Cliente insere a forma de pagamento desejado(papel, moeda ou cartão). | |
 | | 2. O Sistema mostra uma mensagem informando para o Cliente aguardar alguns instantes. |
 | | 3. O Sistema valida a nota de papel-moeda inserida. |
-| | 4. O Sistema adiciona o valor ao saldo disponível. |
-| | 5. O Sistema informa que a nota de papelmoeda foi aceita |
+| | 4. O Sistema informa que a nota de papelmoeda foi aceita |
+| | 5. O Sistema adiciona o valor ao saldo disponível. |
 | | 6. O sistema informa o saldo atual. Caso de Uso é encerrado. |
 
 | Fluxo de Exceção 1: 3a. O Sistema não valida a nota de papel-moeda | |
