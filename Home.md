@@ -60,7 +60,7 @@ sua operação.
 |Identificador |CSU02 |
 |Nome | Solicitar bilhete |
 |Atores | Cliente|
-|Sumário | Um único bilhete de transporte é impresso |
+|Sumário | O cliente coloca a quantidade de bilhetes que deseja retirar e essa quantidade é impressa |
 |Complexidade | Fácil|
 |Regras de Negócio| N/D|
 |Pré-condições |N/D|
