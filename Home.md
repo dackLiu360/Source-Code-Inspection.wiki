@@ -108,29 +108,29 @@ sua operação.
 
 ### 1.4.1 Tela principal
 
-![](https://github.com/dackLiu360/Source-Code-Inspection/blob/master/img/img2.JPG)
+![](https://github.com/dackLiu360/Source-Code-Inspection/blob/master/img2.JPG)
 
 ## 2 Projeto Orientado a Objetos
 
 ### 2.1 Diagrama de Classes Principal
 
-![](https://github.com/dackLiu360/Source-Code-Inspection/blob/master/img/img3.JPG)
+![](https://github.com/dackLiu360/Source-Code-Inspection/blob/master/img3.JPG)
 
 ### 2.2 Diagrama de Classes de interação
 
-![](https://github.com/dackLiu360/Source-Code-Inspection/blob/master/img/img4.JPG)
+![](https://github.com/dackLiu360/Source-Code-Inspection/blob/master/img4.JPG)
 
 ### 2.3 Diagrama de Seqüência – Inserir dinheiro
 
-![](https://github.com/dackLiu360/Source-Code-Inspection/blob/master/img/img5.JPG)
+![](https://github.com/dackLiu360/Source-Code-Inspection/blob/master/img5.JPG)
 
 ### 2.4 Diagrama de Seqüência – Solicitar bilhete
 
-![](https://github.com/dackLiu360/Source-Code-Inspection/blob/master/img/img6.JPG)
+![](https://github.com/dackLiu360/Source-Code-Inspection/blob/master/img6.JPG)
 
 ### 2.5 Diagrama de Seqüência – Solicitar troco
 
-![](https://github.com/dackLiu360/Source-Code-Inspection/blob/master/img/img7.JPG)
+![](https://github.com/dackLiu360/Source-Code-Inspection/blob/master/img7.JPG)
 
 É importante salientar que estes diagramas representam apenas o fluxo principal dos casos
 de uso.
