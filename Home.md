@@ -16,7 +16,7 @@ sua operação.
 
 ### 1.2 Diagrama dos Casos de Uso
 
-![](https://github.com/dackLiu360/Source-Code-Inspection/blob/master/img/img1.JPG)
+![](https://github.com/dackLiu360/Source-Code-Inspection/blob/master/img1.JPG)
 
 ###1.3 Especificação dos Casos de Uso
 
